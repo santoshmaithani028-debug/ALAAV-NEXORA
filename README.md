@@ -1,6 +1,7 @@
 # ALAAV — Professional AWS Rescue Network
 Team Nexora · AWS Winter Hacks 2026
-
+- Kaustubh Poyekar — Team Leader
+- Santosh Maithani — Team Member
 ## Included
 - Dark professional responsive dashboard, rescue board and dedicated volunteer portal.
 - Public HTTPS website delivered by API Gateway and a website Lambda (no CloudFront, local server, ChatGPT hosting or site link).
